@@ -4,7 +4,7 @@
 
 檢驗報告列了兩個項目，手上的檔案是否真的附了兩筆結果？這個小練習用一份虛構的報告示範如何追蹤 FHIR R4 的資源參照。電腦上有 Python 3 即可操作，無須連線或提供病歷。
 
-[在 Google Colab 開啟可執行練習](https://colab.research.google.com/github/leiMizzou/miforum-medical-informatics/blob/main/report-lab.ipynb)。可逐格試驗對調順序、遺漏一項與更正結果。
+[在 Google Colab 開啟可執行練習](https://colab.research.google.com/drive/12aHc-JxvVC6oBY2pW3yG034z115yK5vX)。可逐格試驗對調順序、遺漏一項與更正結果。
 
 ## 讀取報告
 
@@ -22,6 +22,6 @@ python3 check_report.py report.json
 
 輸入為本機的教學用 JSON 陣列，只處理相對路徑的 Observation 參照。若使用絕對網址或 Bundle 的 fullUrl，需要依所採用的交換方式解析；這個練習不涉及臨床判讀。
 
-可以對照 [HL7 FHIR R4 的 DiagnosticReport.result 定義](https://hl7.org/fhir/R4/diagnosticreport-definitions.html#DiagnosticReport.result)、[Observation 資源](https://hl7.org/fhir/R4/observation.html)以及[蜜蜂會的繁體 FHIR 導讀](https://beta.miforum.net.cn/zh-hant/medical-informatics/fhir)。
+可以對照 [HL7 FHIR R4 的 DiagnosticReport.result 定義](https://hl7.org/fhir/R4/diagnosticreport-definitions.html#DiagnosticReport.result)、[Observation 資源](https://hl7.org/fhir/R4/observation.html)以及[蜜蜂會繁體導讀的參照核對段落](https://beta.miforum.net.cn/zh-hant/medical-informatics/fhir#resolve-references)。範例檔可從[蜜蜂會官網下載（JSON）](https://beta.miforum.net.cn/assets/medical-informatics/miforum-r4-example.json)。
 
 蜜蜂會（MiForum）源自醫學信息學論壇，整理醫療資訊實務及同業交流紀錄。[社群沿革與史料](https://beta.miforum.net.cn/about)

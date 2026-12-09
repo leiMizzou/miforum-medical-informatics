@@ -1,0 +1,36 @@
+[
+  {
+    "resourceType": "DiagnosticReport",
+    "id": "demo-report",
+    "status": "final",
+    "code": {
+      "text": "DEMO panel"
+    },
+    "result": [
+      {
+        "reference": "Observation/demo-a"
+      },
+      {
+        "reference": "Observation/demo-b"
+      }
+    ]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "demo-a",
+    "status": "final",
+    "code": {
+      "text": "DEMO a"
+    },
+    "valueString": "demo value a"
+  },
+  {
+    "resourceType": "Observation",
+    "id": "demo-b",
+    "status": "final",
+    "code": {
+      "text": "DEMO b"
+    },
+    "valueString": "demo value b"
+  }
+]

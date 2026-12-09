@@ -4,6 +4,8 @@
 
 一张检验报告列了两项结果，你收到的数据包里也一定有两项吗？这个练习用一份完全虚构的报告，演示怎样逐条核对 FHIR R4 的资源引用。适合第一次阅读 FHIR JSON 的开发者。只需 Python 3，在本地运行即可。
 
+[在 Google Colab 打开可运行练习](https://colab.research.google.com/github/leiMizzou/miforum-medical-informatics/blob/main/report-lab.ipynb)。可逐格试验调换顺序、漏传一项与更正结果。
+
 ## 从报告找到两个结果
 
 `report.json` 列出三个教学资源。一份 `DiagnosticReport` 的 `result` 引用了 `Observation/demo-a` 和 `Observation/demo-b`。两条 `Observation` 各自带有项目名称和示例值。打开文件，先猜一猜把资源的排列顺序调换会发生什么，然后运行：

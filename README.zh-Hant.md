@@ -4,6 +4,8 @@
 
 檢驗報告列了兩個項目，手上的檔案是否真的附了兩筆結果？這個小練習用一份虛構的報告示範如何追蹤 FHIR R4 的資源參照。電腦上有 Python 3 即可操作，無須連線或提供病歷。
 
+[在 Google Colab 開啟可執行練習](https://colab.research.google.com/github/leiMizzou/miforum-medical-informatics/blob/main/report-lab.ipynb)。可逐格試驗對調順序、遺漏一項與更正結果。
+
 ## 讀取報告
 
 `report.json` 裝有一筆 `DiagnosticReport` 與兩筆 `Observation`。先看報告的 `result` 欄位，找出它指向的兩個識別碼。再執行：

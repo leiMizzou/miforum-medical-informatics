@@ -1,6 +1,32 @@
 # 蜜蜂會 MiForum · 醫學資訊學實作練習
 
-[简体中文](README.md) · [醫學資訊學入門](https://beta.miforum.net.cn/zh-hant/medical-informatics)
+[English](README.en.md) · [简体中文](README.md) · [醫學資訊學入門](https://beta.miforum.net.cn/zh-hant/medical-informatics)
+
+## 七個醫院資訊系統小實驗
+
+從[蜜蜂會醫學資訊學知識庫](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge)選了七個問題。先預測結果，再用 [knowledge_lab.py](knowledge_lab.py) 核對。資料都是虛構的，只需 Python 3.8 或更新版本，無需連網或安裝額外套件。下載程式後在同一目錄執行。
+
+```sh
+python3 knowledge_lab.py
+python3 knowledge_lab.py report-delivery
+python3 -m unittest -v knowledge_lab
+```
+
+| 問題與原文 | 先想一想 | 執行後核對 |
+|---|---|---|
+| [病人主索引](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/patient-identity) | 兩院都發了 0007，甲院又傳一次。 | 按發號系統與號碼分組，得到兩個鍵，次數為 2 和 1。 |
+| [醫囑分工](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/clinical-orders) | 改派後還沒執行，執行人欄位應顯示誰？ | 顯示問號。補上完成事件，才看到執行團隊。 |
+| [病歷歸檔](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/record-archive) | 簽署和歸檔各三份，為何還缺文件？ | 清單只有 C 的第一版，找不到已簽署的第二版。 |
+| [臨床術語](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/clinical-terminology) | 同一縮寫出現在檢查目錄和報告標題中。 | 兩個本地項目名稱歸到 test-7，單獨的縮寫留待複核。 |
+| [HIS 整合](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/his-integration) | 申請 A17 連發兩遍，再撤銷一次。 | 待辦數依序為 1、1、0。 |
+| [資料移轉](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/data-portability) | 附件數量沒變，舊報告卻開啟了更正版。 | 按報告和版本比對附件，定位到 R 的第一版。 |
+| [報告送達](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/report-delivery) | 初版的回執來了兩次，更正版發出了。 | 初版有接收證據，更正版只有傳送紀錄，兩版的閱讀狀態都未知。 |
+
+試著修改 `report_delivery()`。在 `rows = delivery(messages, events)` 前加一行 `events.append(("m2", "received"))`，再執行第二個指令。更正版現在有接收紀錄，閱讀狀態為什麼仍是 `unknown`？把新增那行的 `m2` 改成 `m1`，觀察哪一版受影響。第三個指令執行七項獨立測試。
+
+這些規則只用於示範資料關係。`test-7` 是虛構的本地編號，訊息事件也不代表臨床處理結果。
+
+## 延伸練習 · FHIR R4 檢驗報告引用
 
 檢驗報告列了兩個項目，手上的檔案是否真的附了兩筆結果？這個小練習用一份虛構的報告示範如何追蹤 FHIR R4 的資源參照。電腦上有 Python 3 即可操作，無須連線或提供病歷。
 

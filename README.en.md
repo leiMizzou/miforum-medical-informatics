@@ -1,0 +1,31 @@
+# MiForum · Medical informatics labs
+
+[简体中文](README.md) · [繁體中文](README.zh-Hant.md)
+
+## Seven small hospital information system experiments
+
+Explore the [MiForum medical informatics knowledge base](https://beta.miforum.net.cn/en/medical-informatics/knowledge) with [knowledge_lab.py](knowledge_lab.py). Predict each result, then check it. All examples are synthetic. Download the script and run these commands in its directory with Python 3.8 or newer. No packages or network access are needed.
+
+```sh
+python3 knowledge_lab.py
+python3 knowledge_lab.py report-delivery
+python3 -m unittest -v knowledge_lab
+```
+
+| Topic and guide | Predict the outcome | Check the result |
+|---|---|---|
+| [Patient identifiers](https://beta.miforum.net.cn/en/medical-informatics/knowledge/patient-identity) | Two issuers send 0007. One sends it again. | Two namespace and number pairs occur 2 and 1 times. The number of people is unknown. |
+| [Order roles](https://beta.miforum.net.cn/en/medical-informatics/knowledge/clinical-orders) | A request is reassigned before completion. | The actual performer stays unknown until completion is recorded. |
+| [Archiving](https://beta.miforum.net.cn/en/medical-informatics/knowledge/record-archive) | Three documents signed, three archived. What is missing? | The archive has C version 1 but lacks signed version 2. |
+| [Terminology](https://beta.miforum.net.cn/en/medical-informatics/knowledge/clinical-terminology) | Compare two catalog labels and a report title. | Both labels map to local test-7. The abbreviation alone needs review. |
+| [HIS integration](https://beta.miforum.net.cn/en/medical-informatics/knowledge/his-integration) | Submit A17 twice, then cancel once. | The pending counts are 1, 1, 0. |
+| [Data portability](https://beta.miforum.net.cn/en/medical-informatics/knowledge/data-portability) | The file count matches but an old report opens a new attachment. | Comparing bytes by report and version locates R version 1. |
+| [Report delivery](https://beta.miforum.net.cn/en/medical-informatics/knowledge/report-delivery) | The original receipt arrives twice after the correction was sent. | Only v1 has receipt evidence. Viewing is unknown for both. |
+
+Inside `report_delivery()`, insert `events.append(("m2", "received"))` just before `rows = delivery(messages, events)`. Rerun the second command. Why is viewing still `unknown` for the correction? Change the added message ID to `m1` and compare. The third command runs seven independent tests.
+
+These local rules illustrate data relationships. `test-7` is a fictional catalog ID. Message events alone cannot establish clinical follow-up.
+
+## A separate exercise with FHIR R4 references
+
+[Download the synthetic report](report.json) and [the reference checker](check_report.py). Run `python3 check_report.py report.json` to trace both local references. Reorder the resources, then remove one observation while keeping both references. Compare the output with the [FHIR guide](https://beta.miforum.net.cn/en/medical-informatics/fhir#resolve-references).

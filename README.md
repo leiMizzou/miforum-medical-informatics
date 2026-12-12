@@ -1,6 +1,32 @@
 # 蜜蜂会 MiForum · 医学信息学动手练习
 
-[繁體中文](README.zh-Hant.md) · [蜜蜂会医学信息学专题](https://beta.miforum.net.cn/medical-informatics)
+[English](README.en.md) · [繁體中文](README.zh-Hant.md) · [蜜蜂会医学信息学专题](https://beta.miforum.net.cn/medical-informatics)
+
+## 七个医院信息系统小实验
+
+从[蜜蜂会医学信息学知识库](https://beta.miforum.net.cn/medical-informatics/knowledge)选了七个问题。先预测结果，再用 [knowledge_lab.py](knowledge_lab.py) 核对。数据都是虚构的，只需 Python 3.8 或以上版本，无需联网或安装依赖。下载脚本后在同一目录运行。
+
+```sh
+python3 knowledge_lab.py
+python3 knowledge_lab.py report-delivery
+python3 -m unittest -v knowledge_lab
+```
+
+| 问题与原文 | 先想一想 | 运行后核对 |
+|---|---|---|
+| [患者主索引](https://beta.miforum.net.cn/medical-informatics/knowledge/patient-identity) | 两院都发了 0007，甲院又传一次。 | 按发号体系与号码分组，得到两个键，计数为 2 和 1。 |
+| [医嘱分工](https://beta.miforum.net.cn/medical-informatics/knowledge/clinical-orders) | 改派后还没执行，谁应出现在执行人一栏？ | 显示问号。补上完成事件，才看到执行班组。 |
+| [病案归档](https://beta.miforum.net.cn/medical-informatics/knowledge/record-archive) | 签署和归档各三份，为何还缺文书？ | 清单只有 C 的第一版，找不到已签署的第二版。 |
+| [临床术语](https://beta.miforum.net.cn/medical-informatics/knowledge/clinical-terminology) | 同一缩写出现在检查目录和报告标题中。 | 两个本地项目名归到 test-7，孤立的缩写留待复核。 |
+| [HIS 集成](https://beta.miforum.net.cn/medical-informatics/knowledge/his-integration) | 申请 A17 连发两遍，再撤销一次。 | 待办数依次为 1、1、0。 |
+| [迁移核对](https://beta.miforum.net.cn/medical-informatics/knowledge/data-portability) | 附件数量没变，旧报告却打开了更正版。 | 按报告和版本比对附件，定位到 R 的第一版。 |
+| [报告送达](https://beta.miforum.net.cn/medical-informatics/knowledge/report-delivery) | 初版的回执来了两次，更正版发出了。 | 初版有接收证据，更正版只有发送记录，两版的阅读状态都未知。 |
+
+试着修改 `report_delivery()`。在 `rows = delivery(messages, events)` 前加一行 `events.append(("m2", "received"))`，再运行第二条命令。更正版现在有接收记录，阅读状态为什么仍是 `unknown`？试着把新增那行的 `m2` 改成 `m1`，观察哪一版受影响。第三条命令运行七项独立测试。
+
+这些规则只用于演示数据关系。`test-7` 是虚构的本地编号，消息事件也不代表临床处理结果。
+
+## 加练 · FHIR R4 检验报告引用
 
 一张检验报告列了两项结果，你收到的数据包里也一定有两项吗？这个练习用一份完全虚构的报告，演示怎样逐条核对 FHIR R4 的资源引用。适合第一次阅读 FHIR JSON 的开发者。只需 Python 3，在本地运行即可。
 

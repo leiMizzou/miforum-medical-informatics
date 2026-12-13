@@ -12,15 +12,15 @@ python3 knowledge_lab.py report-delivery
 python3 -m unittest -v knowledge_lab
 ```
 
-| 问题与原文 | 先想一想 | 运行后核对 |
-|---|---|---|
-| [患者主索引](https://beta.miforum.net.cn/medical-informatics/knowledge/patient-identity) | 两院都发了 0007，甲院又传一次。 | 按发号体系与号码分组，得到两个键，计数为 2 和 1。 |
-| [医嘱分工](https://beta.miforum.net.cn/medical-informatics/knowledge/clinical-orders) | 改派后还没执行，谁应出现在执行人一栏？ | 显示问号。补上完成事件，才看到执行班组。 |
-| [病案归档](https://beta.miforum.net.cn/medical-informatics/knowledge/record-archive) | 签署和归档各三份，为何还缺文书？ | 清单只有 C 的第一版，找不到已签署的第二版。 |
-| [临床术语](https://beta.miforum.net.cn/medical-informatics/knowledge/clinical-terminology) | 同一缩写出现在检查目录和报告标题中。 | 两个本地项目名归到 test-7，孤立的缩写留待复核。 |
-| [HIS 集成](https://beta.miforum.net.cn/medical-informatics/knowledge/his-integration) | 申请 A17 连发两遍，再撤销一次。 | 待办数依次为 1、1、0。 |
-| [迁移核对](https://beta.miforum.net.cn/medical-informatics/knowledge/data-portability) | 附件数量没变，旧报告却打开了更正版。 | 按报告和版本比对附件，定位到 R 的第一版。 |
-| [报告送达](https://beta.miforum.net.cn/medical-informatics/knowledge/report-delivery) | 初版的回执来了两次，更正版发出了。 | 初版有接收证据，更正版只有发送记录，两版的阅读状态都未知。 |
+| 问题与原文 | 先想一想 | 运行后核对 | 对照练习 |
+|---|---|---|---|
+| [患者主索引](https://beta.miforum.net.cn/medical-informatics/knowledge/patient-identity) | 两院都发了 0007，甲院又传一次。 | 按发号体系与号码分组，得到两个键，计数为 2 和 1。 | [01 · 运行与解读](cases/patient-identity.md) |
+| [医嘱分工](https://beta.miforum.net.cn/medical-informatics/knowledge/clinical-orders) | 改派后还没执行，谁应出现在执行人一栏？ | 显示问号。补上完成事件，才看到执行班组。 | [02 · 运行与解读](cases/clinical-orders.md) |
+| [病案归档](https://beta.miforum.net.cn/medical-informatics/knowledge/record-archive) | 签署和归档各三份，为何还缺文书？ | 清单只有 C 的第一版，找不到已签署的第二版。 | [03 · 运行与解读](cases/record-archive.md) |
+| [临床术语](https://beta.miforum.net.cn/medical-informatics/knowledge/clinical-terminology) | 同一缩写出现在检查目录和报告标题中。 | 两个本地项目名归到 test-7，孤立的缩写留待复核。 | [04 · 运行与解读](cases/clinical-terminology.md) |
+| [HIS 集成](https://beta.miforum.net.cn/medical-informatics/knowledge/his-integration) | 申请 A17 连发两遍，再撤销一次。 | 待办数依次为 1、1、0。 | [05 · 运行与解读](cases/his-integration.md) |
+| [迁移核对](https://beta.miforum.net.cn/medical-informatics/knowledge/data-portability) | 附件数量没变，旧报告却打开了更正版。 | 按报告和版本比对附件，定位到 R 的第一版。 | [06 · 运行与解读](cases/data-portability.md) |
+| [报告送达](https://beta.miforum.net.cn/medical-informatics/knowledge/report-delivery) | 初版的回执来了两次，更正版发出了。 | 初版有接收证据，更正版只有发送记录，两版的阅读状态都未知。 | [07 · 运行与解读](cases/report-delivery.md) |
 
 试着修改 `report_delivery()`。在 `rows = delivery(messages, events)` 前加一行 `events.append(("m2", "received"))`，再运行第二条命令。更正版现在有接收记录，阅读状态为什么仍是 `unknown`？试着把新增那行的 `m2` 改成 `m1`，观察哪一版受影响。第三条命令运行七项独立测试。
 

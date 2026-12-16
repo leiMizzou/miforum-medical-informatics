@@ -50,6 +50,14 @@ python3 check_report.py report.json
 
 可以對照 [HL7 FHIR R4 的 DiagnosticReport.result 定義](https://hl7.org/fhir/R4/diagnosticreport-definitions.html#DiagnosticReport.result)、[Observation 資源](https://hl7.org/fhir/R4/observation.html)以及[蜜蜂會繁體導讀的參照核對段落](https://beta.miforum.net.cn/zh-hant/medical-informatics/fhir#resolve-references)。範例檔可從[蜜蜂會官網下載（JSON）](https://beta.miforum.net.cn/assets/medical-informatics/miforum-r4-example.json)。
 
+## 報告更正後，摘要引用哪一版？
+
+把 [report_versions.py](report_versions.py) 和 [四筆虛構紀錄](report-version-lab.csv) 存到同一個資料夾。用 Python 3.8 或更新版本執行 `python3 report_versions.py`。先看取得的資料是否過時，再核對引用版本與輸入。版本相同時，仍須回頭讀原文確認內容。
+
+`match → stale-input → check-citation → match`
+
+[遮住答案自己判斷](https://beta.miforum.net.cn/zh-hant/medical-ai#version-check) · [跟著報告檢查七個環節](https://beta.miforum.net.cn/zh-hant/medical-informatics#case-route)
+
 ## 從論壇合譯到今天的練習
 
 醫學信息學論壇（MiForum）的網友曾一起翻譯 HL7。朱若華、李明在[《MiForum論壇的十年紀事》](https://beta.miforum.net.cn/about/ten-years#hl7)（簡體中文）記下了這次合作的經過。早期論壇使用 `bbs.miforum.net.cn`。今天，蜜蜂會在[官網](https://beta.miforum.net.cn/zh-hant/)發表這組練習的導讀。[了解 MiForum 與蜜蜂會的關係](https://beta.miforum.net.cn/zh-hant/medical-informatics/miforum-history#forum-today)。

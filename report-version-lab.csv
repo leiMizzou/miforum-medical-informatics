@@ -1,0 +1,5 @@
+﻿time,latest,input,cited,expected
+09:15,v1,v1,v1,match
+10:15,v2,v1,v1,stale-input
+10:15,v2,v2,v1,check-citation
+10:15,v2,v2,v2,match

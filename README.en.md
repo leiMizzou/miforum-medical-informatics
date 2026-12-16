@@ -30,6 +30,14 @@ These local rules illustrate data relationships. `test-7` is a fictional catalog
 
 [Download the synthetic report](report.json) and [the reference checker](check_report.py). Run `python3 check_report.py report.json` to trace both local references. Reorder the resources, then remove one observation while keeping both references. Compare the output with the [FHIR guide](https://beta.miforum.net.cn/en/medical-informatics/fhir#resolve-references).
 
+## Which report version did the summary cite?
+
+Save [report_versions.py](report_versions.py) and the [four synthetic rows](report-version-lab.csv) in the same directory. Run `python3 report_versions.py` with Python 3.8 or newer. Check the version supplied to the model before comparing the citation. Matching versions still require a content review.
+
+`match → stale-input → check-citation → match`
+
+[Try the exercise before reading the answers](https://beta.miforum.net.cn/en/medical-ai#version-check) · [Follow a report through seven hospital workflows](https://beta.miforum.net.cn/en/medical-informatics#case-route)
+
 ## From a shared translation to these exercises
 
 Members of the Medical Informatics Forum (MiForum) once worked together to translate HL7. Zhu Ruohua and Li Ming describe that collaboration in [Ten Years of MiForum](https://beta.miforum.net.cn/about/ten-years#hl7) (in Chinese). The forum used `bbs.miforum.net.cn`. Today the same community, known as 蜜蜂会 (蜜蜂會), publishes the guides for these exercises on the [MiForum website](https://beta.miforum.net.cn/en/). [Read the community history](https://beta.miforum.net.cn/en/medical-informatics/miforum-history#forum-today).

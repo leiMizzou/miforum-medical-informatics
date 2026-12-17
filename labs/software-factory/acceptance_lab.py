@@ -1,4 +1,4 @@
-"""Two synthetic acceptance exercises. Python 3.8+, standard library only.
+"""Three synthetic acceptance exercises. Python 3.8+, standard library only.
 Run with python3 acceptance_lab.py. No input files, writes or network access.
 """
 from unicodedata import normalize
@@ -48,6 +48,16 @@ def candidate(text):
     return len(normalize("NFC", text)) <= 2
 
 
+def handoff(expected, observation):
+    # The service in this exercise associates one unique key with each write.
+    # A match still leaves the reopen and export checks to do.
+    if observation is None or observation.get("operation") != expected["operation"]:
+        return "unknown"
+    if observation != expected:
+        return "review"
+    return "check_reopen_and_export"
+
+
 def check(label, actual, expected):
     if actual != expected:
         raise AssertionError((label, actual, expected))
@@ -64,6 +74,12 @@ def main():
     check("02 legacy 3/3", mismatches(legacy, CASES[:3]), [])
     check("02 legacy 3/5", mismatches(legacy, CASES), ["supplementary", "decomposed"])
     check("02 candidate 5/5", mismatches(candidate, CASES), [])
+    wanted = {"operation": "example-2", "id": "demo", "location": "南楼"}
+    observed = (None, dict(wanted, operation="example-1"),
+                dict(wanted, location="北楼"), wanted.copy())
+    check("03 no result, earlier write, conflict, match",
+          [handoff(wanted, item) for item in observed],
+          ["unknown", "unknown", "review", "check_reopen_and_export"])
 
 
 if __name__ == "__main__":

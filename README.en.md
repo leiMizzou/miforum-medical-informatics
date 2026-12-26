@@ -26,6 +26,10 @@ Inside `report_delivery()`, insert `events.append(("m2", "received"))` just befo
 
 These local rules illustrate data relationships. `test-7` is a fictional catalog ID. Message events alone cannot establish clinical follow-up.
 
+## Testing a medical AI system with two deadlines
+
+The first character and the full draft can each arrive on time in 95 of 100 requests while only 90 requests meet both deadlines. Check the [100 simulated clicks](labs/paired-latency/example.csv) and vary the overlap between the two sets of late requests. [Offline Python exercise](labs/paired-latency/) · [Hospital capacity planning example](https://beta.miforum.net.cn/en/articles/post_3ef70002ce5d4942ba3de61f08f61f4f#section-11)
+
 ## A separate exercise with FHIR R4 references
 
 [Download the synthetic report](report.json) and [the reference checker](check_report.py). Run `python3 check_report.py report.json` to trace both local references. Reorder the resources, then remove one observation while keeping both references. Compare the output with the [FHIR guide](https://beta.miforum.net.cn/en/medical-informatics/fhir#resolve-references).

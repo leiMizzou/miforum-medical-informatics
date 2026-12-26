@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 这些规则只用于演示数据关系。`test-7` 是虚构的本地编号，消息事件也不代表临床处理结果。
 
+## 医疗人工智能验收练习 · 两个 95% 能保证同一次达标吗？
+
+首字和完整草稿各有 95 次按时返回，可能只有 90 次两项都按时。用 [100 条模拟点击](labs/paired-latency/example.csv) 逐行核对，试着改变两组超时的重合次数。[离线练习与 Python 脚本](labs/paired-latency/) · [算力预算原文中的例子](https://beta.miforum.net.cn/articles/post_3ef70002ce5d4942ba3de61f08f61f4f#section-11)
+
 ## 加练 · FHIR R4 检验报告引用
 
 一张检验报告列了两项结果，你收到的数据包里也一定有两项吗？这个练习用一份完全虚构的报告，演示怎样逐条核对 FHIR R4 的资源引用。适合第一次阅读 FHIR JSON 的开发者。只需 Python 3，在本地运行即可。

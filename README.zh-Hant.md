@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 這些規則只用於示範資料關係。`test-7` 是虛構的本地編號，訊息事件也不代表臨床處理結果。
 
+## 醫療人工智慧驗收練習 · 兩個 95% 能保證同一次達標嗎？
+
+首字與完整草稿各有 95 次準時回傳，可能只有 90 次兩項都準時。用 [100 筆模擬點選](labs/paired-latency/example.csv) 逐筆核對，試著改變兩組逾時的重合次數。[離線練習與 Python 程式](labs/paired-latency/) · [運算資源預算原文中的例子](https://beta.miforum.net.cn/zh-hant/articles/post_3ef70002ce5d4942ba3de61f08f61f4f#section-11)
+
 ## 延伸練習 · FHIR R4 檢驗報告引用
 
 檢驗報告列了兩個項目，手上的檔案是否真的附了兩筆結果？這個小練習用一份虛構的報告示範如何追蹤 FHIR R4 的資源參照。電腦上有 Python 3 即可操作，無須連線或提供病歷。

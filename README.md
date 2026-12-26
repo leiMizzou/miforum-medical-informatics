@@ -62,6 +62,10 @@ python3 check_report.py report.json
 
 [遮住答案自己判断](https://beta.miforum.net.cn/medical-ai#version-check) · [沿着报告查七个环节](https://beta.miforum.net.cn/medical-informatics#case-route)
 
+## 医疗 AI 摘要总体通过率 90%，更正报告只有 30%？
+
+用[100 份模拟报告](labs/summary-evaluation/README.md)查第 94 份的引用，再复算分组通过率。可用表格或 Python，试试把拒答单列后，为什么 3/10 会变成 3/8。
+
 ## 从论坛合译到今天的练习
 
 医学信息学论坛（MiForum）的网友曾一起翻译 HL7。朱若华、李明在[《MiForum论坛的十年纪事》](https://beta.miforum.net.cn/about/ten-years#hl7)中写下了这次协作的经过。早年的论坛使用 `bbs.miforum.net.cn`。今天，蜜蜂会在[官网](https://beta.miforum.net.cn/)发布这组练习的配套导读。[了解 MiForum 和蜜蜂会的关系](https://beta.miforum.net.cn/medical-informatics/miforum-history#forum-today)。

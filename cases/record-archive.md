@@ -44,4 +44,8 @@ print(archive_gap(signed, manifest + [("C", 2)]))
 
 The first manifest contains only revision 1 of C. Adding revision 2 covers every signed version. This one-way check still permits older versions.
 
+## 进阶 · 進階 · Further practice
+
+[增加 B1 后，比较六份清单](../labs/archive-manifest/README.md) · [加入 B1 後，比較六份清單](../labs/archive-manifest/README.zh-Hant.md) · [Add B1 and compare six manifests](../labs/archive-manifest/README.en.md)
+
 [全部练习](../README.md) · [全部練習](../README.zh-Hant.md) · [All seven labs](../README.en.md)

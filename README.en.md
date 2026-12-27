@@ -46,6 +46,10 @@ Save [report_versions.py](report_versions.py) and the [four synthetic rows](repo
 
 Check the citation in case 94 of [100 synthetic reports](labs/summary-evaluation/README.en.md). Use a spreadsheet or Python to calculate both group rates and see why excluding abstentions changes 3/10 to 3/8.
 
+## Three documents were signed. How many can you open?
+
+Compare [six synthetic archive manifests](labs/archive-manifest/README.en.md) in a spreadsheet or Python. Count entries, matching versions and readable versions to spot a stale copy, a duplicate and a file that fails to open.
+
 ## From a shared translation to these exercises
 
 Members of the Medical Informatics Forum (MiForum) once worked together to translate HL7. Zhu Ruohua and Li Ming describe that collaboration in [Ten Years of MiForum](https://beta.miforum.net.cn/about/ten-years#hl7) (in Chinese). The forum used `bbs.miforum.net.cn`. Today the same community, known as 蜜蜂会 (蜜蜂會), publishes the guides for these exercises on the [MiForum website](https://beta.miforum.net.cn/en/). [Read the community history](https://beta.miforum.net.cn/en/medical-informatics/miforum-history#forum-today).

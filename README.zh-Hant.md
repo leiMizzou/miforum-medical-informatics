@@ -66,6 +66,10 @@ python3 check_report.py report.json
 
 用[100 份模擬報告](labs/summary-evaluation/README.zh-Hant.md)核對第 94 份的引用，再驗算分組通過率。使用試算表或 Python，看看移除拒答後，為何 3/10 會變成 3/8。
 
+## 三份文件都簽了，歸檔後能開啟幾份？
+
+對照[六組模擬歸檔清單](labs/archive-manifest/README.zh-Hant.md)，找出舊版本、重複的資料列和無法開啟的檔案。用試算表或 Python 分別計算資料列數、相符版本數和可讀版本數。
+
 ## 從論壇合譯到今天的練習
 
 醫學信息學論壇（MiForum）的網友曾一起翻譯 HL7。朱若華、李明在[《MiForum論壇的十年紀事》](https://beta.miforum.net.cn/about/ten-years#hl7)（簡體中文）記下了這次合作的經過。早期論壇使用 `bbs.miforum.net.cn`。今天，蜜蜂會在[官網](https://beta.miforum.net.cn/zh-hant/)發表這組練習的導讀。[了解 MiForum 與蜜蜂會的關係](https://beta.miforum.net.cn/zh-hant/medical-informatics/miforum-history#forum-today)。

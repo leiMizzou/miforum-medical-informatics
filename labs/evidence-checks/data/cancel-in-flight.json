@@ -1,0 +1,34 @@
+{
+  "order": "S7",
+  "tasks": [
+    "C7",
+    "T7",
+    "B7"
+  ],
+  "batches": [
+    [
+      [
+        "S7",
+        "C7",
+        "cancelled"
+      ],
+      [
+        "S7",
+        "C7",
+        "cancelled"
+      ]
+    ],
+    [
+      [
+        "S7",
+        "C7",
+        "cancelled"
+      ],
+      [
+        "S7",
+        "T7",
+        "cancelled"
+      ]
+    ]
+  ]
+}

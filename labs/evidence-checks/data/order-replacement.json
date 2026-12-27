@@ -1,0 +1,17 @@
+{
+  "original": "A10",
+  "replacement": "B11",
+  "notifications": [
+    [
+      "09:06",
+      "B11",
+      "accepted"
+    ],
+    [
+      "09:07",
+      "A10",
+      "returned"
+    ]
+  ],
+  "drop_id_at": "09:07"
+}

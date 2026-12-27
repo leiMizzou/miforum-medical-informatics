@@ -1,0 +1,25 @@
+{
+  "required_method": "M",
+  "item": "X",
+  "rows": [
+    [
+      "X",
+      "M",
+      2,
+      "g/L"
+    ],
+    [
+      "X",
+      "M",
+      2000,
+      "mg/L"
+    ],
+    [
+      "X",
+      null,
+      2,
+      "g/L"
+    ]
+  ],
+  "remove_unit_from_row": 2
+}

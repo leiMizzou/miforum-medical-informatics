@@ -1,0 +1,20 @@
+{
+  "documents": [
+    {
+      "id": "D9",
+      "written": "06 15:00",
+      "type": "original"
+    },
+    {
+      "id": "A1",
+      "written": "07 09:00",
+      "type": "addendum",
+      "parent": "D9"
+    }
+  ],
+  "snapshots": [
+    "06 18:00",
+    "07 09:00"
+  ],
+  "remove_parent_from": "A1"
+}

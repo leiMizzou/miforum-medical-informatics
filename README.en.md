@@ -26,6 +26,10 @@ Inside `report_delivery()`, insert `events.append(("m2", "received"))` just befo
 
 These local rules illustrate data relationships. `test-7` is a fictional catalog ID. Message events alone cannot establish clinical follow-up.
 
+## What can two models get wrong together?
+
+Start with two errors a disagreement review would miss. [Twelve small experiments](labs/evidence-checks/README.en.md) let you change one condition in a model review, a cancellation log or an offline export. Each has its own synthetic data and a table to check against.
+
 ## After a failed cutover, can a net gain of six hide a missing edit?
 
 Eight additions, three edits and two cancellations. The counts match. Which edit failed? [Run the exercise](labs/rollback-reconcile/README.en.md) · [Worked example and calculation](https://beta.miforum.net.cn/en/medical-informatics/knowledge/labs/rollback-reconcile#replay)

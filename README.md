@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 这些规则只用于演示数据关系。`test-7` 是虚构的本地编号，消息事件也不代表临床处理结果。
 
+## 两个模型都同意，错在哪里？
+
+只复核分歧会漏掉两个共同错误。试试[12 个可以改动输入的小实验](labs/evidence-checks/README.md)，从模型复核、回执去重到导出文件的离线可读性。每个实验都有模拟数据、对照表和验证方法。
+
 ## 切换失败回退，净增 6 条能证明 13 个事件都恢复了吗？
 
 8 条新增、3 条修改、2 条撤销。总数对上了，哪一笔没有恢复？ [下载与复算](labs/rollback-reconcile/README.md) · [回退对账原题与算式](https://beta.miforum.net.cn/medical-informatics/knowledge/labs/rollback-reconcile#replay)

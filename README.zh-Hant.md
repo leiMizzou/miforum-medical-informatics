@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 這些規則只用於示範資料關係。`test-7` 是虛構的本地編號，訊息事件也不代表臨床處理結果。
 
+## 兩個模型都同意，錯在哪裡？
+
+只複核分歧會漏掉兩個共同錯誤。試試[12 個可調整輸入的小實驗](labs/evidence-checks/README.zh-Hant.md)，從模型複核、回覆去重到匯出檔案的離線可讀性。每個實驗都有模擬資料、對照表與驗證方法。
+
 ## 切換失敗回復舊系統，淨增 6 筆能證明 13 個事件都復原了嗎？
 
 新增 8 筆、修改 3 筆、撤銷 2 筆。總數相符，哪一筆沒有復原？ [下載與重算](labs/rollback-reconcile/README.zh-Hant.md) · [回復舊系統的原題與算式](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/labs/rollback-reconcile#replay)

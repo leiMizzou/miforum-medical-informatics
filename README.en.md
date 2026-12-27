@@ -26,6 +26,10 @@ Inside `report_delivery()`, insert `events.append(("m2", "received"))` just befo
 
 These local rules illustrate data relationships. `test-7` is a fictional catalog ID. Message events alone cannot establish clinical follow-up.
 
+## Did the AI assistant actually book an appointment?
+
+Two attempts time out. Only one is confirmed. Inspect [nine synthetic booking attempts](labs/appointment-check/README.en.md) for late reminders, conflicting sites and repeated messages. Reverse the order and compare your conclusions.
+
 ## Testing a medical AI system with two deadlines
 
 The first character and the full draft can each arrive on time in 95 of 100 requests while only 90 requests meet both deadlines. Check the [100 simulated clicks](labs/paired-latency/example.csv) and vary the overlap between the two sets of late requests. [Offline Python exercise](labs/paired-latency/) · [Hospital capacity planning example](https://beta.miforum.net.cn/en/articles/post_3ef70002ce5d4942ba3de61f08f61f4f#section-11)
@@ -49,6 +53,10 @@ Check the citation in case 94 of [100 synthetic reports](labs/summary-evaluation
 ## Three documents were signed. How many can you open?
 
 Compare [six synthetic archive manifests](labs/archive-manifest/README.en.md) in a spreadsheet or Python. Count entries, matching versions and readable versions to spot a stale copy, a duplicate and a file that fails to open.
+
+## The tests passed. What can the next shift trust?
+
+Follow one equipment inspection form through [three handoff exercises](labs/software-factory/README.en.md). Try exporting the same record you just created and decide what to check next.
 
 ## From a shared translation to these exercises
 

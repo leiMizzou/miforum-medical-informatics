@@ -1,0 +1,15 @@
+case,signal,requested_site,appointment,site,revision,status
+A,slot_displayed,north,,,,
+B,request_id,north,b1,north,1,pending
+C,timeout,south,,,,
+D,timeout,south,d1,south,1,pending
+D,timeout,south,d1,south,2,booked
+E,reminder,north,e1,north,2,cancelled
+E,reminder,north,e1,north,1,booked
+F,request_id,north,f1,south,1,booked
+G,reminder,south,g1,south,1,booked
+G,reminder,south,g1,south,1,booked
+H,request_id,south,h1,south,2,booked
+H,request_id,south,h1,south,2,cancelled
+I,timeout,north,i1,north,1,booked
+I,timeout,north,i2,north,1,booked

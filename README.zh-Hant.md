@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 這些規則只用於示範資料關係。`test-7` 是虛構的本地編號，訊息事件也不代表臨床處理結果。
 
+## AI 就醫助手說「已預約」，如何確認？
+
+兩次請求都逾時，為何只有一次能確認？用[九次模擬預約](labs/appointment-check/README.zh-Hant.md)檢查遲到的提醒、院區衝突和重複回報。先讀表格，再反轉順序，核對結果是否改變。
+
 ## 醫療人工智慧驗收練習 · 兩個 95% 能保證同一次達標嗎？
 
 首字與完整草稿各有 95 次準時回傳，可能只有 90 次兩項都準時。用 [100 筆模擬點選](labs/paired-latency/example.csv) 逐筆核對，試著改變兩組逾時的重合次數。[離線練習與 Python 程式](labs/paired-latency/) · [運算資源預算原文中的例子](https://beta.miforum.net.cn/zh-hant/articles/post_3ef70002ce5d4942ba3de61f08f61f4f#section-11)
@@ -69,6 +73,10 @@ python3 check_report.py report.json
 ## 三份文件都簽了，歸檔後能開啟幾份？
 
 對照[六組模擬歸檔清單](labs/archive-manifest/README.zh-Hant.md)，找出舊版本、重複的資料列和無法開啟的檔案。用試算表或 Python 分別計算資料列數、相符版本數和可讀版本數。
+
+## 測試全過了，接班的人還缺什麼？
+
+從一張設備巡檢單開始，試試[三次交接練習](labs/software-factory/README.zh-Hant.md)。把新增與匯出串起來，再判斷下一班該驗證哪一步。
 
 ## 從論壇合譯到今天的練習
 

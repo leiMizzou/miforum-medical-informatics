@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 这些规则只用于演示数据关系。`test-7` 是虚构的本地编号，消息事件也不代表临床处理结果。
 
+## AI 就医助手说「已预约」，怎么核实？
+
+两次请求都超时，为什么只有一次能确认？用[九次模拟预约](labs/appointment-check/README.md)检查迟到的旧提醒、院区冲突和重复回报。先看表格，再反过来读一遍，核对结果是否改变。
+
 ## 医疗人工智能验收练习 · 两个 95% 能保证同一次达标吗？
 
 首字和完整草稿各有 95 次按时返回，可能只有 90 次两项都按时。用 [100 条模拟点击](labs/paired-latency/example.csv) 逐行核对，试着改变两组超时的重合次数。[离线练习与 Python 脚本](labs/paired-latency/) · [算力预算原文中的例子](https://beta.miforum.net.cn/articles/post_3ef70002ce5d4942ba3de61f08f61f4f#section-11)
@@ -69,6 +73,10 @@ python3 check_report.py report.json
 ## 三份文书都签了，归档后能打开几份？
 
 对照[六组模拟归档清单](labs/archive-manifest/README.md)，找出旧版本、重复行和打不开的文件。用表格或 Python 分别计算清单行数、版本匹配数和可读数。
+
+## 两项测试都通过了，能交班吗？
+
+从一张设备巡检单入手，试试[三次交接练习](labs/software-factory/README.md)。把新建和导出连起来，再判断下一班应该验证哪一步。
 
 ## 从论坛合译到今天的练习
 

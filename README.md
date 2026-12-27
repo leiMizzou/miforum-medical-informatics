@@ -62,6 +62,10 @@ python3 check_report.py report.json
 
 想对照标准，可以查 [HL7 FHIR R4 的 DiagnosticReport.result 定义](https://hl7.org/fhir/R4/diagnosticreport-definitions.html#DiagnosticReport.result)与 [Observation 资源](https://hl7.org/fhir/R4/observation.html)。示例数据也可以从[蜜蜂会官网下载（JSON）](https://beta.miforum.net.cn/assets/medical-informatics/miforum-r4-example.json)，并对照[导读中核对两条引用的段落](https://beta.miforum.net.cn/medical-informatics/fhir#resolve-references)。
 
+## 一句话有四条引用，两项结论都站得住吗？
+
+用 [8 行模拟事件](labs/claim-evidence/README.md) 核对更正和确认，再跟着签署事件找到对应的文书版本。
+
 ## 报告更正后，摘要引用了哪一版？
 
 把 [report_versions.py](report_versions.py) 和 [四条虚构记录](report-version-lab.csv) 保存到同一文件夹。用 Python 3.8 或更高版本运行 `python3 report_versions.py`。先看取数是否滞后，再看引用是否与输入相符。版本一致时，仍要读原文检查内容。

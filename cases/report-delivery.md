@@ -45,4 +45,6 @@ True False
 
 The two flags test for evidence of receipt and viewing of revision 2. Only a receipt for m2 changes the first flag. Neither run proves anyone read it.
 
+[核对两项结论](../labs/claim-evidence/README.md) · [核對兩項結論](../labs/claim-evidence/README.zh-Hant.md) · [Check both claims](../labs/claim-evidence/README.en.md)
+
 [全部练习](../README.md) · [全部練習](../README.zh-Hant.md) · [All seven labs](../README.en.md)

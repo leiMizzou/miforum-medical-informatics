@@ -42,6 +42,10 @@ The first character and the full draft can each arrive on time in 95 of 100 requ
 
 [Download the synthetic report](report.json) and [the reference checker](check_report.py). Run `python3 check_report.py report.json` to trace both local references. Reorder the resources, then remove one observation while keeping both references. Compare the output with the [FHIR guide](https://beta.miforum.net.cn/en/medical-informatics/fhir#resolve-references).
 
+## Do four citations support both claims in a summary?
+
+Use [eight fictional events](labs/claim-evidence/README.en.md) to check a correction and its acknowledgement, then trace a signing event to the right note.
+
 ## Which report version did the summary cite?
 
 Save [report_versions.py](report_versions.py) and the [four synthetic rows](report-version-lab.csv) in the same directory. Run `python3 report_versions.py` with Python 3.8 or newer. Check the version supplied to the model before comparing the citation. Matching versions still require a content review.

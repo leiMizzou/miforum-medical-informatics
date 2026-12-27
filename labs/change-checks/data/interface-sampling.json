@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "queries": 996,
+  "confirmed_queries": 996,
+  "order": "O01",
+  "initial": "active",
+  "other_actions": [["O01", "create", true], ["O01", "change", true]],
+  "runs": [[["O01", "cancel", false, "active"], ["O01", "retry", true, "active"]], [["O01", "cancel", true, "active"], ["O01", "retry", true, "active"]], [["O01", "cancel", true, "active"], ["O01", "retry", true, "revoked"]]]
+}

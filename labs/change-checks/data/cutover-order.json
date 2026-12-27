@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "crosswalk": [["O71", "N18"]],
+  "opened": "23:54",
+  "cutover": "00:00",
+  "received": "00:12",
+  "initial": ["O71", "R6", 1, null],
+  "replay": ["O71", "R6", 1, null],
+  "amendment": ["O71", "R6", 2, 1]
+}

@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "unit": "CNY 10000",
+  "years": 3,
+  "exits": 1,
+  "offers": {"A": {"setup": 6, "annual": 8, "exit": 4}, "B": {"setup": 3, "annual": 9, "exit": 1}},
+  "drills": [[0, 0, true], [0, 3, true], [0, 5, true], [0, 5, null]]
+}

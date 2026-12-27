@@ -82,6 +82,8 @@ python3 check_report.py report.json
 
 对照[六组模拟归档清单](labs/archive-manifest/README.md)，找出旧版本、重复行和打不开的文件。用表格或 Python 分别计算清单行数、版本匹配数和可读数。
 
+再查[30 份附件](labs/attachment-match/README.md)。两份同样大小的文件互换后，怎样用两张表找出错挂的病案？
+
 ## 两项测试都通过了，能交班吗？
 
 从一张设备巡检单入手，试试[三次交接练习](labs/software-factory/README.md)。把新建和导出连起来，再判断下一班应该验证哪一步。

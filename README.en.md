@@ -62,6 +62,8 @@ Check the citation in case 94 of [100 synthetic reports](labs/summary-evaluation
 
 Compare [six synthetic archive manifests](labs/archive-manifest/README.en.md) in a spreadsheet or Python. Count entries, matching versions and readable versions to spot a stale copy, a duplicate and a file that fails to open.
 
+Compare [30 attachments](labs/attachment-match/README.en.md) with the source inventory. Which two files can trade places without changing either byte count?
+
 ## The tests passed. What can the next shift trust?
 
 Follow one equipment inspection form through [three handoff exercises](labs/software-factory/README.en.md). Try exporting the same record you just created and decide what to check next.

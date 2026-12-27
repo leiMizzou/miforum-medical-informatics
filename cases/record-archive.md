@@ -50,4 +50,6 @@ The first manifest contains only revision 1 of C. Adding revision 2 covers every
 
 [按签署事件查版本](../labs/claim-evidence/README.md) · [依簽署事件查版本](../labs/claim-evidence/README.zh-Hant.md) · [Follow the signing event](../labs/claim-evidence/README.en.md)
 
+[附件内容与挂接核对](../labs/attachment-match/README.md) · [附件內容與連結核對](../labs/attachment-match/README.zh-Hant.md) · [Match attachments to records](../labs/attachment-match/README.en.md)
+
 [全部练习](../README.md) · [全部練習](../README.zh-Hant.md) · [All seven labs](../README.en.md)

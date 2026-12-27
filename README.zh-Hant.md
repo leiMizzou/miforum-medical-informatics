@@ -82,6 +82,8 @@ python3 check_report.py report.json
 
 對照[六組模擬歸檔清單](labs/archive-manifest/README.zh-Hant.md)，找出舊版本、重複的資料列和無法開啟的檔案。用試算表或 Python 分別計算資料列數、相符版本數和可讀版本數。
 
+再查[30 份附件](labs/attachment-match/README.zh-Hant.md)。對調兩份一樣大的檔案後，如何用兩張表找出連錯的病歷？
+
 ## 測試全過了，接班的人還缺什麼？
 
 從一張設備巡檢單開始，試試[三次交接練習](labs/software-factory/README.zh-Hant.md)。把新增與匯出串起來，再判斷下一班該驗證哪一步。

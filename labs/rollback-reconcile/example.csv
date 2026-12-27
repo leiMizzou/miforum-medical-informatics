@@ -1,0 +1,14 @@
+event,action,record,expected_before,intended_after,snapshot
+E01,add,D01,-,v1,-
+E02,add,D02,-,v1,-
+E03,add,D03,-,v1,-
+E04,add,D04,-,v1,-
+E05,add,D05,-,v1,-
+E06,add,D06,-,v1,-
+E07,add,D07,-,v1,-
+E08,add,D08,-,v1,-
+E09,edit,D09,v1,v2,v1
+E10,edit,D10,v1,v2,v0
+E11,edit,D11,v1,v2,v1
+E12,cancel,D12,v1,-,v1
+E13,cancel,D13,v1,-,v1

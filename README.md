@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 这些规则只用于演示数据关系。`test-7` 是虚构的本地编号，消息事件也不代表临床处理结果。
 
+## 切换失败回退，净增 6 条能证明 13 个事件都恢复了吗？
+
+8 条新增、3 条修改、2 条撤销。总数对上了，哪一笔没有恢复？ [下载与复算](labs/rollback-reconcile/README.md) · [回退对账原题与算式](https://beta.miforum.net.cn/medical-informatics/knowledge/labs/rollback-reconcile#replay)
+
 ## AI 就医助手说「已预约」，怎么核实？
 
 两次请求都超时，为什么只有一次能确认？用[九次模拟预约](labs/appointment-check/README.md)检查迟到的旧提醒、院区冲突和重复回报。先看表格，再反过来读一遍，核对结果是否改变。

@@ -26,6 +26,10 @@ python3 -m unittest -v knowledge_lab
 
 這些規則只用於示範資料關係。`test-7` 是虛構的本地編號，訊息事件也不代表臨床處理結果。
 
+## 切換失敗回復舊系統，淨增 6 筆能證明 13 個事件都復原了嗎？
+
+新增 8 筆、修改 3 筆、撤銷 2 筆。總數相符，哪一筆沒有復原？ [下載與重算](labs/rollback-reconcile/README.zh-Hant.md) · [回復舊系統的原題與算式](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/labs/rollback-reconcile#replay)
+
 ## AI 就醫助手說「已預約」，如何確認？
 
 兩次請求都逾時，為何只有一次能確認？用[九次模擬預約](labs/appointment-check/README.zh-Hant.md)檢查遲到的提醒、院區衝突和重複回報。先讀表格，再反轉順序，核對結果是否改變。

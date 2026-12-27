@@ -44,4 +44,8 @@ print(attachment_changes(old, swapped))
 
 Compare file hashes by report and revision. Reordering rows changes no associations. Swapping file contents breaks both associations.
 
+## 切换回退核对 · 切換回復核對 · Cutover reconciliation
+
+[净增 6 条为什么要核对 13 项？](../labs/rollback-reconcile/README.md) · [淨增 6 筆為何要核對 13 項？](../labs/rollback-reconcile/README.zh-Hant.md) · [How can six more records hide a failed edit?](../labs/rollback-reconcile/README.en.md)
+
 [全部练习](../README.md) · [全部練習](../README.zh-Hant.md) · [All seven labs](../README.en.md)

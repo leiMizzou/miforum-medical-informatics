@@ -30,6 +30,8 @@ python3 -m unittest -v knowledge_lab
 
 一份 2 月開出的申請，3 月才回來。號碼已經換人，報告該進哪份檔案？試著改動開單日，再看[六道驗收題的模擬輸入和對照表](labs/change-checks/README.zh-Hant.md)。
 
+為什麼收到兩筆回覆，更正報告仍可能被拒收？對照[醫院檢驗報告的三種回覆](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/report-delivery#replay)與[可離線執行的驗算範例](labs/report-receipts/README.zh-Hant.md)。
+
 ## 兩個模型都同意，錯在哪裡？
 
 只複核分歧會漏掉兩個共同錯誤。試試[12 個可調整輸入的小實驗](labs/evidence-checks/README.zh-Hant.md)，從模型複核、回覆去重到匯出檔案的離線可讀性。每個實驗都有模擬資料、對照表與驗證方法。

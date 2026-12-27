@@ -4,15 +4,15 @@
 
 ## 旧版报告的回执又来一次，能证明更正版已送达吗？
 
-[检验报告推送成功，怎样核对后续状态？](https://beta.miforum.net.cn/medical-informatics/knowledge/report-delivery)
+[医院检验报告更正后，旧回执能证明新版送达吗？](https://beta.miforum.net.cn/medical-informatics/knowledge/report-delivery)
 
 舊版報告的回執又來一次，能證明更正版已送達嗎？
 
-[檢驗報告推送成功，怎樣核對後續狀態？](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/report-delivery)
+[醫院檢驗報告更正後，舊回覆能證明新版已送達嗎？](https://beta.miforum.net.cn/zh-hant/medical-informatics/knowledge/report-delivery)
 
 Does a repeated receipt for an old report cover its correction?
 
-[Tracking delivery and follow-up for revised lab reports](https://beta.miforum.net.cn/en/medical-informatics/knowledge/report-delivery)
+[Can an old receipt confirm delivery of a corrected lab report?](https://beta.miforum.net.cn/en/medical-informatics/knowledge/report-delivery)
 
 ## 动手验证 · 實作 · Try it
 
@@ -46,5 +46,11 @@ True False
 The two flags test for evidence of receipt and viewing of revision 2. Only a receipt for m2 changes the first flag. Neither run proves anyone read it.
 
 [核对两项结论](../labs/claim-evidence/README.md) · [核對兩項結論](../labs/claim-evidence/README.zh-Hant.md) · [Check both claims](../labs/claim-evidence/README.en.md)
+
+[两条消息都有回执，更正报告为什么仍会被拒收？](../labs/report-receipts/README.md)
+
+[兩則訊息都收到回覆，更正報告為什麼仍會被拒收？](../labs/report-receipts/README.zh-Hant.md)
+
+[Why can both messages get responses if the correction was rejected?](../labs/report-receipts/README.en.md)
 
 [全部练习](../README.md) · [全部練習](../README.zh-Hant.md) · [All seven labs](../README.en.md)

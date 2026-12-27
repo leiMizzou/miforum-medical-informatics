@@ -1,0 +1,7 @@
+scenario,time,identifier,code
+A,09:02,M1,ok
+A,09:12,M1,ok
+B,09:02,M1,ok
+B,09:12,M2,ok
+C,09:02,M1,ok
+C,09:12,M2,fatal-error

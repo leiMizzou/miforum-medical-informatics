@@ -30,6 +30,8 @@ python3 -m unittest -v knowledge_lab
 
 一份 2 月开出的申请，3 月才回来。号码已经换人，报告该进哪份档案？试着改动开单日，再看[六道验收题的模拟输入和对照表](labs/change-checks/README.md)。
 
+为什么有了两条回执，更正报告仍可能被拒收？对照[医院检验报告的三种回执](https://beta.miforum.net.cn/medical-informatics/knowledge/report-delivery#replay)和[可离线运行的复算示例](labs/report-receipts/README.md)。
+
 ## 两个模型都同意，错在哪里？
 
 只复核分歧会漏掉两个共同错误。试试[12 个可以改动输入的小实验](labs/evidence-checks/README.md)，从模型复核、回执去重到导出文件的离线可读性。每个实验都有模拟数据、对照表和验证方法。

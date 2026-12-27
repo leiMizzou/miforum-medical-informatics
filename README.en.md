@@ -30,6 +30,8 @@ These local rules illustrate data relationships. `test-7` is a fictional catalog
 
 A February order returns in March after its number has been reassigned. Which record should receive the result? Change the order date and compare the [inputs and outcomes for six exercises](labs/change-checks/README.en.md).
 
+How can the system reject a correction even with two receipts on file? Compare [three responses to a hospital lab report](https://beta.miforum.net.cn/en/medical-informatics/knowledge/report-delivery#replay) and [reproduce the counts offline](labs/report-receipts/README.en.md).
+
 ## What can two models get wrong together?
 
 Start with two errors a disagreement review would miss. [Twelve small experiments](labs/evidence-checks/README.en.md) let you change one condition in a model review, a cancellation log or an offline export. Each has its own synthetic data and a table to check against.
